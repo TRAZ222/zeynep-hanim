@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zeynep ❤️</title>
+
+<style>
+body{
+    background: linear-gradient(to bottom, #ffd6e7, #fff0f5);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding-top: 100px;
+}
+
+h1{
+    color: #ff1493;
+}
+
+button{
+    font-size: 20px;
+    padding: 15px 25px;
+    margin: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.kalp{
+    background: #ff4d6d;
+    color: white;
+    border-radius: 50px;
+}
+
+.adam{
+    background: lightblue;
+    border-radius: 20px;
+}
+
+#soru2, #baybay{
+    display: none;
+}
+</style>
+</head>
+<body>
+
+<div id="soru1">
+    <h1>İsmin ne olsun?</h1>
+
+    <button class="kalp" onclick="zeynepSecildi()">
+        ❤️ Zeynep ❤️
+    </button>
+
+    <button class="adam" onclick="adamSecildi()">
+        Herhangi bir adam
+    </button>
+</div>
+
+<div id="soru2">
+    <h1>❤️ Hoş geldin Zeynep ❤️</h1>
+    <h2>2. soru burada gelecek 😊</h2>
+</div>
+
+<div id="baybay">
+    <h1>Senle işim yok baybay 👋</h1>
+</div>
+
+<script>
+function zeynepSecildi(){
+    document.getElementById("soru1").style.display = "none";
+    document.getElementById("soru2").style.display = "block";
+}
+
+function adamSecildi(){
+    document.getElementById("soru1").style.display = "none";
+    document.getElementById("baybay").style.display = "block";
+}
+</script>
+
+</body>
+</html>
